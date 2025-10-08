@@ -1,0 +1,7 @@
+{
+  "softmax_min_conf": 0.65,
+  "cosine_min_sim": 0.8,
+  "margin_min": 0.15,
+  "vote_window": 7,
+  "seq_len": 32
+}

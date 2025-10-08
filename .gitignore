@@ -1,0 +1,40 @@
+# --- Python: never commit your env or caches ---
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+
+# Common build / artifacts
+build/
+dist/
+.site/
+.coverage
+htmlcov/
+.env
+.env.*
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# If you ever generate models/media locally (keep out of git)
+models/
+checkpoints/
+*.onnx
+*.tflite
+*.h5
+*.pt
+*.pth
+*.ckpt
